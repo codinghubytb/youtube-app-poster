@@ -1,0 +1,37 @@
+# Fichiers de configuration sensibles
+config.py
+apps.googleusercontent.com.json
+token.pickle
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environnements virtuels
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Vidéos (éviter de commit des fichiers lourds)
+*.mp4
+*.avi
+*.mov
+*.mkv
